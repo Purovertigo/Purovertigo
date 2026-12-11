@@ -1,6 +1,6 @@
 # Puro Vértigo
 
-![Puro Vértigo](cubo-circular.jpg)
+![Puro Vértigo](9260c08f-10c0-d73b-e904-11279b3fcfe8.jpeg)
 
 Puro Vértigo es ropa y código hechos en Calpe, sin prisa y sin atajos.
 
